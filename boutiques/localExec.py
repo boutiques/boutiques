@@ -446,6 +446,8 @@ class LocalExecutor:
                     + conOptsString
                     + str(conPath)
                     + " "
+                    + self.shell
+                    + " "
                     + dsname
                 )
             (stdout, stderr), exit_code = self._localExecute(container_command)
